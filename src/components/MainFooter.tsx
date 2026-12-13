@@ -206,6 +206,17 @@ export const MainFooter: React.FC<MainFooterProps> = ({ onNavigate, onSelectServ
           <p className="text-zinc-600 font-mono">
             Precision Earthworks &amp; Engineering | Kingston, ON
           </p>
+          <p className="text-zinc-500">
+            Developed by{' '}
+            <a
+              href="https://aurevanedigital.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-zinc-300 hover:text-white underline underline-offset-4 transition-colors font-medium"
+            >
+              Aurevane Digital
+            </a>
+          </p>
         </div>
       </div>
     </footer>
